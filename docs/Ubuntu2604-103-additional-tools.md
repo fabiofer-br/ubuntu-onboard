@@ -22,9 +22,25 @@ While VS Code has great SQL extensions, a dedicated Database GUI is essential wh
 The Python toolchain has shifted drastically. Traditional tools like `pip` and `venv` are often slow, but a tool called **`uv`** (built in Rust) has become the modern standard for 2026.
 
 * **Why it’s great:** It manages Python versions, virtual environments, and package dependencies up to **10x to 100x faster** than standard pip. If you are building automated scripts or reporting engines, `uv` will save you hours of waiting on environments.
+
 * **How to install:**  
 ```bash
+sudo apt install python3
+```
+```bash
+sudo apt install python-is-python3
+```
+```bash
 curl -LsSf https://astral.sh/uv/install.sh | sh
+```
+After installed, exit your current shell.
+
+Enter a new shell session and verify with:
+```bash
+python --version
+```
+```bash
+uv --version	# Try also: uv --help 
 ```
 
 
